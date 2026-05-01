@@ -1,0 +1,21 @@
+{
+  "name": "agentx-new-backend",
+  "version": "1.0.0",
+  "description": "Empty backend project template",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "client:dev": "npm --prefix frontend run dev",
+    "client:build": "npm --prefix frontend run build",
+    "test": "node -e \"console.log('No tests configured')\""
+  },
+  "dependencies": {
+    "axios": "^1.15.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.4.1",
+    "socket.io": "^4.8.3"
+  }
+}
